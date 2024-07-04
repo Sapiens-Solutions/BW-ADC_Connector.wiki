@@ -12,7 +12,7 @@
 Тип таблицы ‘RSDS’ – ‘Источник данных’
 
 
-![image](https://github.com/Sapiens-Solutions/BW-ADC_Connector/assets/145361143/43c76d46-76ea-4c71-8e2c-e0cd25ff63ff)
+![image](https://github.com/Sapiens-Solutions/BW-ADC_Connector/assets/145361143/4fe676fe-eced-4161-8c0f-044366acfc2f)
 
 ### На уровне описания колонок:
 На уровне описания колонок никаких новых характеристик не добавляется, все укладывается в стандартную модель ADC
