@@ -1,7 +1,7 @@
 ## Введение
 ADSO в BW – это основной объект хранения данных, аналогичный таблице в СУБД. Технически ADSO в BW – это набор таблиц в SAP HANA,  но логически - это одна таблица. При загрузке в Дата каталог имеет смысл исключать технические поля, которые присутствуют в каждом объекте ADSO:
 
-![image](https://github.com/Sapiens-Solutions/BW-ADC_Connector/assets/145361143/90e2e53b-0fa6-4a25-a0bb-2cf33135449f)
+![image](https://github.com/user-attachments/assets/b15e2067-bfe7-43e6-9649-413983d17ff2)
 
 
 
