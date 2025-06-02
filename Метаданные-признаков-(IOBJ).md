@@ -11,7 +11,7 @@
 ### На уровне описания таблицы:
 Схема БД – возвращается из сервиса, но в нем определена как константа ‘BW’
 Тип таблицы ‘IOBJ’ – ‘Признаки’
-![image](https://github.com/Sapiens-Solutions/BW-ADC_Connector/assets/145361143/3772ce2f-f6e9-43b0-9cef-ce0695eb793f) 
+![image](https://github.com/user-attachments/assets/be59b304-c5ce-4301-8d6b-4b8bb3174f80)
 
 Также на уровне описания таблицы добавлены следующие характеристики:
 * Признак наличия иерархий hasHierarchy.
@@ -23,5 +23,6 @@
 ### На уровне описания колонок:
 SAP BW использует собственные типы данных, поэтому при загрузке метаданных в ADC необходимо либо расширить список возможных, либо проводить мэппинг типов данных SAP BW на возможные типы данных Arenadata Catalog. Более подробно: [https://help.sap.com/docs/SAP_DATA_SERVICES/df959412681b4619a38f03ff90207e6b/a4195f18b346469787bdb579e93ae127.html](https://help.sap.com/docs/SAP_DATA_SERVICES/df959412681b4619a38f03ff90207e6b/a4195f18b346469787bdb579e93ae127.html) 
 
-![image](https://github.com/Sapiens-Solutions/BW-ADC_Connector/assets/145361143/d81f5fe9-c04b-40ed-b49b-341703ab0820) 
+![image](https://github.com/user-attachments/assets/f10fb0db-0131-4833-a66b-616686af9844)
+
 Дополнительно для колонки добавлен признак ведения истории изменения значений по колонке признака – timeDependent. Фактически он означает, ведется ли на атрибуте признака история его изменения.
